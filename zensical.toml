@@ -548,7 +548,7 @@ nav = [
     { "Privacy Policy" = "about/privacy.md" },
     { "Tags" = "about/tags.md" },
   ] },
-  { "Blog" = "blog/index.md" },
+  { "Blog" = "https://silvan.zahno.dev/blog/" },
 ]
 
 [project.theme]
@@ -639,10 +639,6 @@ name = "Sponsor on GitHub"
 [project.plugins.macros]
 [project.plugins.offline]
 [project.plugins.glightbox]
-
-[project.plugins.blog]
-blog_toc = true
-authors_file = "{blog}/.authors.yml"
 
 [project.plugins.rss]
 match_path = ".*"

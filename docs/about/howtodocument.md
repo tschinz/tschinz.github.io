@@ -17,7 +17,6 @@ nav = [
     "about/index.md",
     { "Credits" = "about/credits.md" },
   ] },
-  { "Blog" = "blog/index.md" },
 ]
 ```
 
